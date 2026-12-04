@@ -1,0 +1,14 @@
+{
+    "run_id": "X-04",
+    "task": "xor",
+    "NH": 4,
+    "hidden_activation": "sigmoid",
+    "output_activation": "sigmoid",
+    "init_range": 1.0,
+    "learning_rate": 0.5,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "X-02 settings with bias switched on."
+}

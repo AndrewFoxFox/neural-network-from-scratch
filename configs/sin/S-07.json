@@ -1,0 +1,14 @@
+{
+    "run_id": "S-07",
+    "task": "sin",
+    "NH": 10,
+    "hidden_activation": "relu",
+    "output_activation": "linear",
+    "init_range": 0.5,
+    "learning_rate": 0.1,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "S-01 with ReLU hidden units instead of tanh."
+}

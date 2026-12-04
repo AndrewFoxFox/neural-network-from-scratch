@@ -1,0 +1,14 @@
+{
+    "run_id": "L-14",
+    "task": "letters",
+    "NH": 80,
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 2,
+    "bias": true,
+    "notes": "L-09 with seed 2 instead of 42, to check the result isn't down to the starting weights."
+}

@@ -1,0 +1,14 @@
+{
+    "run_id": "L-09",
+    "task": "letters",
+    "NH": 80,
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "L-06 (softmax, learning rate 0.01) with 80 hidden units instead of 40."
+}

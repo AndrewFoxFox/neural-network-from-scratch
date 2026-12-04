@@ -1,0 +1,14 @@
+{
+    "run_id": "L-15",
+    "task": "letters",
+    "NH": 80,
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 2000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "L-09 with 2000 epochs instead of 1000, to see if training longer makes it overfit."
+}

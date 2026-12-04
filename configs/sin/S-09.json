@@ -1,0 +1,14 @@
+{
+    "run_id": "S-09",
+    "task": "sin",
+    "NH": 1,
+    "hidden_activation": "tanh",
+    "output_activation": "linear",
+    "init_range": 0.5,
+    "learning_rate": 0.1,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "S-01 with 1 hidden unit to test underfitting."
+}

@@ -1,0 +1,13 @@
+{
+    "run_id": "X-01",
+    "task": "xor",
+    "NH": 4,
+    "hidden_activation": "sigmoid",
+    "output_activation": "sigmoid",
+    "init_range": 1.0,
+    "learning_rate": 0.1,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "notes": ""
+}

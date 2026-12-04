@@ -1,0 +1,14 @@
+{
+    "run_id": "S-10",
+    "task": "sin",
+    "NH": 40,
+    "hidden_activation": "tanh",
+    "output_activation": "linear",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "S-06 (40 hidden units) with learning rate 0.01 instead of 0.1."
+}

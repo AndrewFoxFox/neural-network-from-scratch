@@ -1,0 +1,14 @@
+{
+    "run_id": "S-11",
+    "task": "sin",
+    "NH": 5,
+    "hidden_activation": "tanh",
+    "output_activation": "linear",
+    "init_range": 0.5,
+    "learning_rate": 0.1,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "S-05 with 5 hidden units, the brief's minimum."
+}

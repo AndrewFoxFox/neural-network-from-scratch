@@ -1,0 +1,14 @@
+{
+    "run_id": "S-04",
+    "task": "sin",
+    "NH": 10,
+    "hidden_activation": "tanh",
+    "output_activation": "linear",
+    "init_range": 0.5,
+    "learning_rate": 0.00025,
+    "epochs": 1000,
+    "update_every": 400,
+    "seed": 42,
+    "bias": true,
+    "notes": "S-01 with one update per epoch (batch), learning rate / 400."
+}

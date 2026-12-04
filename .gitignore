@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Not part of the project
+docs/
+tests/
+
+# Letter recognition data (download it, see README)
+data/*.data

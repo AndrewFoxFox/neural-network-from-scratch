@@ -1,0 +1,14 @@
+{
+    "run_id": "L-07",
+    "task": "letters",
+    "NH": 20,
+    "hidden_activation": "tanh",
+    "output_activation": "sigmoid",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "L-05 (20 hidden units) with a sigmoid output instead of softmax."
+}

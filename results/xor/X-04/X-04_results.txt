@@ -1,0 +1,9 @@
+Test Error: [0.00489924]
+Input: [0 0], Target: [0], Output: [0.04890965]
+Predicted: 0, Correct: 0
+Input: [0 1], Target: [1], Output: [0.92866268]
+Predicted: 1, Correct: 1
+Input: [1 0], Target: [1], Output: [0.93064548]
+Predicted: 1, Correct: 1
+Input: [1 1], Target: [0], Output: [0.08547359]
+Predicted: 0, Correct: 0

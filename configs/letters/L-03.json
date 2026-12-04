@@ -1,0 +1,14 @@
+{
+    "run_id": "L-03",
+    "task": "letters",
+    "NH": 10,
+    "hidden_activation": "tanh",
+    "output_activation": "softmax",
+    "init_range": 0.5,
+    "learning_rate": 0.01,
+    "epochs": 1000,
+    "update_every": 1,
+    "seed": 42,
+    "bias": true,
+    "notes": "L-02 (softmax output) with learning rate 0.01 instead of 0.1."
+}

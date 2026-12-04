@@ -1,0 +1,14 @@
+Config keys  (configs/<task>/<run ID>.json)
+
+run_id             name of the run, matches the file name, e.g. "X-01"
+task               "xor", "sin" or "letters"
+NH                 number of hidden units (brief: xor 3-4+, sin 5+, letters ~10 to start)
+hidden_activation  hidden layer function, e.g. "sigmoid" or "tanh" or "reLU"
+output_activation  output layer function, e.g. "sigmoid" or "linear" or "softMax"
+init_range         size of the small random starting weights
+learning_rate      step size for weight updates
+epochs             passes through the training data (brief: letters at least 1000)
+update_every       how often weights are updated
+seed               fixed number = same run every time, null = different every time, 42 = The Answer to the Ultimate Quest of Life, the Universe and Everything.
+bias               true or false: add a bias to each hidden and output unit (missing = false)
+notes              anything to remember about the run
